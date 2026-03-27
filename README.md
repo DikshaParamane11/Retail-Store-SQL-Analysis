@@ -1,5 +1,4 @@
-# 🛒 Retail Store SQL Analysis
-
+# 🛒 Retail Store Analysis
 ## 📌 Project Overview
 This project focuses on analyzing retail store data using SQL to uncover insights related to customers, products, and sales trends.
 
